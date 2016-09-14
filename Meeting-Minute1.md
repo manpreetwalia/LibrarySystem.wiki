@@ -15,11 +15,15 @@ Divide the tasks among team members.
 
 _Issues log:_
 _Resolved Issues:_ Code/Classes division and  work strategy. ___________________________
+
 _New Isues:_ N/A_____________________________________________________________
-Action Item Task/Classes division Person Responsible Respective team members Completion Date 22, September 2016 ___________________________________________
+
+_Action Item:_ Task/Classes division _Person Responsible:_ Respective team members _Completion Date:_ 22,September 2016 ___________________________________________
+
 _Meeting Evaluation_
 The division of tasks /classes issue and work strategy was discussed in the meeting.
+
 _Next Meeting Scheduled:_
-15, September 2016.
+15,September 2016.
 
 
