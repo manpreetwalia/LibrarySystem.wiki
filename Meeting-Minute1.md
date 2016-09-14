@@ -14,11 +14,11 @@ _Decisions made:_
 Divide the tasks among team members.
 
 _Issues log:_
-_Resolved Issues:_ Code/Classes division and  work strategy. ___________________________
+_Resolved Issues:_ Code/Classes division and  work strategy. 
 
-_New Isues:_ N/A_____________________________________________________________
+_New Isues:_ N/A
 
-_Action Item:_ Task/Classes division _Person Responsible:_ Respective team members _Completion Date:_ 22,September 2016 ___________________________________________
+_Action Item:_ Task/Classes division _Person Responsible:_ Respective team members _Completion Date:_ 22,September 2016 
 
 _Meeting Evaluation_
 The division of tasks /classes issue and work strategy was discussed in the meeting.
