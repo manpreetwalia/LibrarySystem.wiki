@@ -41,6 +41,7 @@ Step 	Actor 	System
 5.4 The use case terminates.
 
 **5 Alternate Flows**
+
 1.1	Borrowing Restrictions Apply
 If at step 2.2 of the basic flow the system finds that the borrower has borrowing restrictions due to overdue loans, having borrowed the maximum number of books permitted, or exceeding the maximum amount of fines owing, then:
 Step 	Actor 	System 
