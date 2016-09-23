@@ -14,7 +14,7 @@ Post-conditions: Display the all detail of book like author name, title, publish
 Data required:   Unique book ID
 
 
-**3.<B3><List Books>**
+**3 .<B3><List Books>**
 
 Description:        Display all books that are present in library record or catalogue.
 Pre-conditions:   Detail of all the books must be available in record
@@ -30,7 +30,7 @@ Post-conditions: Display all the detail of book.
 Data required:     Author name
 
 
-**5. **<B5> <Find Book by Title >****
+**5.<B5> <Find Book by Title >**
 
 Description:        Search a book from the library catalogue by entering the title of book.
 Pre-conditions:   Title of book must be entered when record the book in catalogue.
