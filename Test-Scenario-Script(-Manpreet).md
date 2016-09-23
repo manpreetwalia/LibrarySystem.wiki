@@ -1,4 +1,4 @@
-### Scenario #: BOOK
+** Scenario #: BOOK**
 Scenario Description
 •	Add a new book in the library record. Enter the detail of book like Author name, Title of book, Id of book, edition of book etc. Search book by author, title, author and title, id and check the state of book.
 Version Control
