@@ -18,7 +18,7 @@ Use Case
 • HasReachedLoanLimit
 • FindLoanByBorrower
 # Test Components/Requirements
-This test scenario covers the following high-level test requirements (see scripts below for specific requirements covered by each test script):
+This test scenario covers the following high-level test requirements:
 • Library System Software
 • Kiosk
 • Issue books on loans by members
