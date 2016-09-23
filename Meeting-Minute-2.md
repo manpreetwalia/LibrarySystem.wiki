@@ -5,8 +5,11 @@ Project meeting minutes:
 
 Members present:
 1. Gaganjot Kaur Saini
+
 2.Manpreet Kaur Walia
+
 2. Jawwad Aamer Khan
+
 3. Mir Mohammad Baqer
 
 Decisions made:
