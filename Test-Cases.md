@@ -1,4 +1,4 @@
-### <L1> - <CreateLoan>:
+#####  <L1> - <CreateLoan>:
 
 ## Description: Borrower swipes their library card. If no any restrictions, scan book and loan created.
 ## Pre-conditions: Borrower must be library member and having library card. Book must have valid barcode. No borrow ## restrictions. (No FineLimitReached and/or No more than three books can be issued).
